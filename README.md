@@ -18,7 +18,22 @@
   - Conversion funnel (visit → cart → purchase)<br>
   - Average order value and repeat customers<br>
   - Device and location-based insights
-
-
+<br/>
 <h2> 🤳 Connect with me:</h2>
-[linkedin]:https://www.linkedin.com/in/chan-aye-bb1b463a4/
+[linkedin]:https://www.linkedin.com/in/chan-aye-bb1b463a4/ <br/>
+
+<h2>💻 Tech Stack:</h2>
+- Python 
+- R
+- SPSS
+- Azure
+- MySQL
+- MicrosoftSQLServer
+- Canva
+- Figma
+- Matplotlib
+- NumPy
+- Pandas
+- Plotly
+- Power Bi
+- HTML5
